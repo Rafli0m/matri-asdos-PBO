@@ -20,6 +20,9 @@ Repositori ini berisi kumpulan materi, modul panduan, latihan, tugas, serta stud
     - [9. `pertmuan 6 d3 si` — Enkapsulasi, Access Modifier, Getter & Setter (D3 SI)](#9-pertmuan-6-d3-si--enkapsulasi-access-modifier-getter--setter-d3-si)
     - [10. `Pertemuan 6tk` — Operasi File I/O & Array of Objects Karyawan (TK)](#10-pertemuan-6tk--operasi-file-io--array-of-objects-karyawan-tk)
     - [11. `pertemuan 7 d3` — Pewarisan (Inheritance) & Polimorfisme (D3)](#11-pertemuan-7-d3--pewarisan-inheritance--polimorfisme-d3)
+    - [12. `pertemuan 8 d3` — Kelas Abstrak, Keyword `final`, & Polimorfisme (D3)](#12-pertemuan-8-d3--kelas-abstrak-keyword-final--polimorfisme-d3)
+    - [13. `pertemuan 8 tk` — Pewarisan (Inheritance) & Access Modifier `protected` (TK)](#13-pertemuan-8-tk--pewarisan-inheritance--access-modifier-protected-tk)
+    - [14. `responsi 1` — Studi Kasus Kasir Toko (Array of Objects & Perulangan For)](#14-responsi-1--studi-kasus-kasir-toko-array-of-objects--perulangan-for)
   - [🚀 Panduan Menjalankan Program](#-panduan-menjalankan-program)
   - [💡 Tips Praktikum & Prinsip Clean Code](#-tips-praktikum--prinsip-clean-code)
 
@@ -147,6 +150,34 @@ Fokus: Konsep pewarisan sifat antar-class (*Superclass* ke *Subclass*) menggunak
   - **`ContohPembayaran.java`**: Implementasi *Method Overriding* pada sistem metode pembayaran kasir (`Pembayaran` $\rightarrow$ `EWallet`, `TransferBank`, `Qris`).
   - **`ContohBangunDatar.java`**: Implementasi *Method Overriding* untuk rumus perhitungan luas yang berbeda pada method `hitungLuas()` (`BangunDatar` $\rightarrow$ `Persegi`, `PersegiPanjang`, `Segitiga`).
   - **`ContohOverloading.java`**: Implementasi Polimorfisme Statis (*Method Overloading*) pada class `Kalkulator` dengan variasi jumlah dan tipe parameter pada method `tambah()`.
+
+---
+
+### 12. `pertemuan 8 d3` — Kelas Abstrak, Keyword `final`, & Polimorfisme (D3)
+Fokus: Penerapan *Abstract Class* dan *Abstract Method*, pembatasan pewarisan dan overriding menggunakan keyword `final`, serta pemanggilan method secara polimorfik melalui array bertipe kelas induk.
+* **`MODUL_PERTEMUAN_8.md`**: Modul panduan praktikum Pertemuan 8 (konsep kelas/method abstrak, `final`, polimorfisme, bedah kode Latihan 1, Latihan 2, & Tugas, panduan struktur package di VS Code, serta FAQ Asisten Dosen).
+* **`Presentasi_Modul_8_PBO.pptx`**: Slide presentasi materi Pertemuan 8 PBO.
+* **Subfolder `latihan/latihan/` (package `latihan`)**:
+  - **`Main.java`**: Studi kasus Latihan 1 perhitungan Berat Badan Ideal (BBI) menggunakan *abstract class* `Manusia`, *abstract method* `HtgBBI()`, subclass `Laki_Laki`, *final class* & *final method* pada `Perempuan`, input `BufferedReader`, serta array polimorfik `Manusia[]`.
+  - **`Latihan2.java`**: Studi kasus Latihan 2 perhitungan luas dan keliling bangun datar menggunakan *abstract class* `BangunDatar`, *abstract method* `hitungLuas()` & `hitungKeliling()`, *final method* `tampilkanInfo()`, serta subclass `Persegi` dan `PersegiPanjang`.
+* **Subfolder `tugas/tugas/` (package `tugas`)**:
+  - **`Main.java`**: Studi kasus Tugas cetak ciri-ciri makhluk hidup menggunakan *abstract class* `MakhlukHidup`, *abstract method* `cetakCiri()`, serta implementasi polimorfik pada subclass `Manusia`, `Hewan`, dan `Tumbuhan`.
+
+---
+
+### 13. `pertemuan 8 tk` — Pewarisan (Inheritance) & Access Modifier `protected` (TK)
+Fokus: Implementasi pewarisan antar-class menggunakan `extends` dan constructor `super(...)` serta pemanfaatan access modifier `protected` agar method perhitungan di superclass dapat diakses oleh subclass.
+* **`Karyawan.java`, `KaryawanTetap.java`, & `Main.java`**: Studi kasus penggajian karyawan (`Karyawan` $\rightarrow$ `KaryawanTetap`) dengan method `protected hitungMasaKerja()`, `GajiPokok()`, serta kalkulasi `hitungTunjangan()` dan atribut `NIP`.
+* **Subfolder `Pertemuan 8/`**:
+  - **`Kendaraan.java`, `Mobil.java`, & `Main.java`**: Studi kasus penyewaan kendaraan (`Kendaraan` $\rightarrow$ `Mobil`) dengan method `protected hitungUsia()`, `hargaSewa()`, atribut `noPlat`, serta perhitungan `hitungDiskon()` berdasarkan usia kendaraan.
+
+---
+
+### 14. `responsi 1` — Studi Kasus Kasir Toko (Array of Objects & Perulangan For)
+Fokus: Evaluasi penerapan materi Pertemuan 5 TK & Pertemuan 6 TK meliputi perulangan `for`, pembuatan class & constructor dengan `this`, method perhitungan, serta pengelolaan *Array of Objects*.
+* **`Soal_Responsi_1.pdf`**: Lembar soal dan kriteria penilaian Responsi 1 Praktikum PBO (studi kasus Kasir Toko).
+* **`Jawaban_Responsi_1.pdf`**: Kunci jawaban lengkap, rubrik bobot penilaian (total 100 poin), dan penjelasan alur logika program.
+* **`Main.java`**: Implementasi solusi lengkap program Kasir Toko dengan class `Barang` (`hitungTotal()`, `hitungDiskon()`, `hitungBayar()`), deklarasi `Barang[]`, serta input/output menggunakan `Scanner` dan perulangan `for`.
 
 ---
 
